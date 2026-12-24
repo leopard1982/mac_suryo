@@ -1,0 +1,54 @@
+[kcminputrc][Mouse]
+cursorTheme=WhiteSur-cursors
+
+[kdeglobals][General]
+ColorScheme=WhiteSurSoftDark
+fixed=DejaVu Sans Mono,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+font=Inter,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+menuFont=Inter,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+toolBarFont=Inter,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+
+[kdeglobals][Icons]
+Theme=WhiteSur-dark
+
+[kdeglobals][KDE]
+widgetStyle=kvantum
+
+[kwinrc][org.kde.kdecoration2]
+library=org.kde.kwin.aurorae
+theme=__aurorae__svg__WhiteSur-dark
+
+[kwinrc][TabBox]
+ApplicationsMode=0
+DesktopMode=0
+LayoutName=macswitcher3
+
+[plasmarc][Theme]
+name=WhiteSurSoftDark
+
+[krunnerrc][General]
+FreeFloating=true
+
+[Kvantum/kvantum.kvconfig][General]
+theme=WhiteSurDark
+
+[Kvantum/kvantum.kvconfig][Applications]
+WhiteSur-opaqueDark=dolphin, kate, kwrite, ark, okular, gwenview, xdg-desktop-portal-kde, kdialog, plasmashell
+
+[okularrc][UiSettings]
+ColorScheme=WhiteSurSoftDark
+
+[gtk-3.0/settings.ini][Settings]
+gtk-application-prefer-dark-theme=true
+gtk-theme-name=WhiteSur-Dark
+gtk-icon-theme-name=WhiteSur-dark
+gtk-cursor-theme-name=WhiteSur-cursors
+gtk-font-name=Inter,  10
+
+[gtk-4.0/settings.ini][Settings]
+gtk-application-prefer-dark-theme=true
+gtk-theme-name=WhiteSur-Dark
+gtk-icon-theme-name=WhiteSur-dark
+gtk-cursor-theme-name=WhiteSur-cursors
+gtk-font-name=Inter,  10
